@@ -14,7 +14,8 @@
 **Databases**  
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/-ChromaDB-00A86B)
+![Qdrant](https://img.shields.io/badge/VectorDB-Qdrant-red)
+
 
 **AI / LLM**  
 ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C)
